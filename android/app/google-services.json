@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "616955314661",
+    "firebase_url": "https://mod13-2a8b5-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "mod13-2a8b5",
+    "storage_bucket": "mod13-2a8b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616955314661:android:6c4e55792d197b0008ef0c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBM98iZnLL6xsnylq03ZRAb6LGA3-jS8Zo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
